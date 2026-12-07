@@ -1,6 +1,6 @@
 {
  "source": "spapi-promotions",
- "generatedAt": "2026-12-07T06:34:42Z",
+ "generatedAt": "2026-12-07T22:45:51Z",
  "periodStart": "2026-09-07",
  "periodEnd": "2026-12-13",
  "searchFrom": "2026-07-29",
@@ -1865,8 +1865,8 @@
    "units": 12,
    "sales": 175.55,
    "currency": "USD",
-   "discount": "3",
-   "discountKind": "AMOUNT_OFF_LIST_PRICE"
+   "discount": "100%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
    "id": "A2OM7PJZM4KO79",
@@ -2028,22 +2028,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A5MRG7P2SFB8T",
-   "kind": "coupon",
-   "name": "Ahorra 15 % en nuestros productos",
-   "m": "ES",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B0DMTJXH9W"
-   ],
-   "units": 6,
-   "sales": 103.76,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A2SW6YMJX4GJPF",
    "kind": "coupon",
    "name": "Ahorra 15 % en nuestros productos",
@@ -2079,26 +2063,17 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A309MVI3S5X035",
+   "id": "A5MRG7P2SFB8T",
    "kind": "coupon",
-   "name": "Bespaar 15% op onze producten",
-   "m": "NL",
+   "name": "Ahorra 15 % en nuestros productos",
+   "m": "ES",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B072PPT9V3",
-    "B07JZCWJMW",
-    "B0933B1NKB",
-    "B0D7QMZZDG",
-    "B0DMTJXH9W",
-    "B0DMTMHVK4",
-    "B0DNT4FNZ9",
-    "B0DNTPCLRN",
-    "B0FNX21TZF",
-    "B0GQVR12BX"
+    "B0DMTJXH9W"
    ],
-   "units": 14,
-   "sales": 198.65,
+   "units": 6,
+   "sales": 103.76,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -2131,6 +2106,31 @@
    ],
    "units": 0,
    "sales": 0.0,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A309MVI3S5X035",
+   "kind": "coupon",
+   "name": "Bespaar 15% op onze producten",
+   "m": "NL",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B072PPT9V3",
+    "B07JZCWJMW",
+    "B0933B1NKB",
+    "B0D7QMZZDG",
+    "B0DMTJXH9W",
+    "B0DMTMHVK4",
+    "B0DNT4FNZ9",
+    "B0DNTPCLRN",
+    "B0FNX21TZF",
+    "B0GQVR12BX"
+   ],
+   "units": 14,
+   "sales": 198.65,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -2225,6 +2225,54 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
+   "id": "A1O7KSGT34WEB4",
+   "kind": "coupon",
+   "name": "Sparen Sie 15 % auf unsere Produkte",
+   "m": "DE",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0D7QMZZDG"
+   ],
+   "units": 2,
+   "sales": 24.26,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A14O24LHO99UMM",
+   "kind": "coupon",
+   "name": "Sparen Sie 15 % auf unsere Produkte",
+   "m": "DE",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B072PPT9V3"
+   ],
+   "units": 193,
+   "sales": 2757.29,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A2GQ0YSZ5EDKDD",
+   "kind": "coupon",
+   "name": "Sparen Sie 15 % auf unsere Produkte",
+   "m": "DE",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0DNT4FNZ9"
+   ],
+   "units": 52,
+   "sales": 714.54,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
    "id": "A1FQVJ489YS0S1",
    "kind": "coupon",
    "name": "Sparen Sie 15 % auf unsere Produkte",
@@ -2264,54 +2312,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A2GQ0YSZ5EDKDD",
-   "kind": "coupon",
-   "name": "Sparen Sie 15 % auf unsere Produkte",
-   "m": "DE",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B0DNT4FNZ9"
-   ],
-   "units": 52,
-   "sales": 714.54,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "A14O24LHO99UMM",
-   "kind": "coupon",
-   "name": "Sparen Sie 15 % auf unsere Produkte",
-   "m": "DE",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B072PPT9V3"
-   ],
-   "units": 193,
-   "sales": 2757.29,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "A1O7KSGT34WEB4",
-   "kind": "coupon",
-   "name": "Sparen Sie 15 % auf unsere Produkte",
-   "m": "DE",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B0D7QMZZDG"
-   ],
-   "units": 2,
-   "sales": 24.26,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A1CLA3URMM6APX",
    "kind": "coupon",
    "name": "Zaoszczędź 15% na nasze produkty",
@@ -2332,22 +2332,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A1J9GEJK25K2MZ",
-   "kind": "coupon",
-   "name": "Économisez 15 % sur nos produits",
-   "m": "FR",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B0933B1NKB"
-   ],
-   "units": 5,
-   "sales": 35.35,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A3ANNHL14040LV",
    "kind": "coupon",
    "name": "Économisez 15 % sur nos produits",
@@ -2364,17 +2348,17 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A245T1USHGTB7",
+   "id": "A1J9GEJK25K2MZ",
    "kind": "coupon",
    "name": "Économisez 15 % sur nos produits",
-   "m": "BE",
+   "m": "FR",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B0DNTPCLRN"
+    "B0933B1NKB"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 5,
+   "sales": 35.35,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -2400,6 +2384,22 @@
    ],
    "units": 10,
    "sales": 197.15,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A245T1USHGTB7",
+   "kind": "coupon",
+   "name": "Économisez 15 % sur nos produits",
+   "m": "BE",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -2780,22 +2780,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "AUXCNRHWU0PEL",
-   "kind": "coupon",
-   "name": "Save 15% on wall protection gliders",
-   "m": "IE",
-   "start": "2026-10-09",
-   "end": "2026-10-09",
-   "asins": [
-    "B0DNTPCLRN"
-   ],
-   "units": 0,
-   "sales": 0.0,
-   "currency": "USD",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "ABY6TVSZNTU88",
    "kind": "coupon",
    "name": "Save 15% on wall protection gliders",
@@ -2807,6 +2791,22 @@
    ],
    "units": 1,
    "sales": 6.21,
+   "currency": "USD",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "AUXCNRHWU0PEL",
+   "kind": "coupon",
+   "name": "Save 15% on wall protection gliders",
+   "m": "IE",
+   "start": "2026-10-09",
+   "end": "2026-10-09",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "USD",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -3800,22 +3800,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "AL91QOPMX9W1S",
-   "kind": "coupon",
-   "name": "Save 10% on Baby Corner Protectors",
-   "m": "IE",
-   "start": "2026-10-30",
-   "end": "2026-11-03",
-   "asins": [
-    "B07PPXKJPQ"
-   ],
-   "units": 0,
-   "sales": 0.0,
-   "currency": "USD",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A1XZM1LK319F9B",
    "kind": "coupon",
    "name": "Save 10% on Baby Corner Protectors",
@@ -3829,6 +3813,22 @@
    ],
    "units": 5,
    "sales": 40.21,
+   "currency": "USD",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "AL91QOPMX9W1S",
+   "kind": "coupon",
+   "name": "Save 10% on Baby Corner Protectors",
+   "m": "IE",
+   "start": "2026-10-30",
+   "end": "2026-11-03",
+   "asins": [
+    "B07PPXKJPQ"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5152,22 +5152,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A1HYOD9E7BSOCP",
-   "kind": "coupon",
-   "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
-   "m": "PL",
-   "start": "2026-11-24",
-   "end": "2026-11-30",
-   "asins": [
-    "B0DNTPCLRN"
-   ],
-   "units": 1,
-   "sales": 20.72,
-   "currency": "PLN",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A2FULLREMFB9LC",
    "kind": "coupon",
    "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
@@ -5184,19 +5168,19 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A2KGSCJKXY5ER2",
+   "id": "A1HYOD9E7BSOCP",
    "kind": "coupon",
-   "name": "Zaoszczę 25 dź% na Piankowe Osłony na Narożniki dla Niemowląt",
+   "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
    "m": "PL",
    "start": "2026-11-24",
    "end": "2026-11-30",
    "asins": [
-    "B0GGJ6VRCQ"
+    "B0DNTPCLRN"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 1,
+   "sales": 20.72,
    "currency": "PLN",
-   "discount": "25%",
+   "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
@@ -5211,6 +5195,22 @@
    ],
    "units": 1,
    "sales": 54.69,
+   "currency": "PLN",
+   "discount": "25%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A2KGSCJKXY5ER2",
+   "kind": "coupon",
+   "name": "Zaoszczę 25 dź% na Piankowe Osłony na Narożniki dla Niemowląt",
+   "m": "PL",
+   "start": "2026-11-24",
+   "end": "2026-11-30",
+   "asins": [
+    "B0GGJ6VRCQ"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "PLN",
    "discount": "25%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5373,8 +5373,8 @@
    "asins": [
     "B0DJ1DGY6J"
    ],
-   "units": 215,
-   "sales": 1827.17,
+   "units": 369,
+   "sales": 3137.14,
    "currency": "EUR"
   },
   {
@@ -5388,8 +5388,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 30,
-   "sales": 270.6,
+   "units": 61,
+   "sales": 550.22,
    "currency": "EUR"
   },
   {
@@ -5405,8 +5405,8 @@
     "B0DMTJXH9W",
     "B0FVGB9FHJ"
    ],
-   "units": 105,
-   "sales": 1989.8,
+   "units": 177,
+   "sales": 3318.92,
    "currency": "EUR"
   },
   {
@@ -5422,8 +5422,8 @@
     "B0DMTJXH9W",
     "B0FVGB9FHJ"
    ],
-   "units": 11,
-   "sales": 2585.0,
+   "units": 19,
+   "sales": 4629.94,
    "currency": "SEK"
   },
   {
@@ -5442,8 +5442,8 @@
     "B0FVG9MZR8",
     "B0FVGB9FHJ"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 1,
+   "sales": 108.29,
    "currency": "PLN"
   },
   {
@@ -5461,8 +5461,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 3,
+   "sales": 96.87,
    "currency": "PLN"
   },
   {
@@ -5478,8 +5478,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 75,
-   "sales": 551.9,
+   "units": 112,
+   "sales": 825.02,
    "currency": "EUR"
   },
   {
@@ -5493,8 +5493,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 1,
-   "sales": 33.38,
+   "units": 3,
+   "sales": 100.14,
    "currency": "PLN"
   },
   {
@@ -5510,8 +5510,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 1,
-   "sales": 13.29,
+   "units": 2,
+   "sales": 21.83,
    "currency": "EUR"
   },
   {
@@ -5525,8 +5525,8 @@
    "asins": [
     "B0DJ1DGY6J"
    ],
-   "units": 29,
-   "sales": 260.87,
+   "units": 44,
+   "sales": 396.73,
    "currency": "EUR"
   },
   {
@@ -5544,8 +5544,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 45,
-   "sales": 360.75,
+   "units": 79,
+   "sales": 634.16,
    "currency": "EUR"
   },
   {
@@ -5561,8 +5561,8 @@
     "B0F63Q4BLX",
     "B0F79C4Y9C"
    ],
-   "units": 6,
-   "sales": 119.82,
+   "units": 11,
+   "sales": 219.67,
    "currency": "EUR"
   },
   {
@@ -5578,8 +5578,8 @@
     "B0DMTJXH9W",
     "B0FVGB9FHJ"
    ],
-   "units": 15,
-   "sales": 299.1,
+   "units": 31,
+   "sales": 614.96,
    "currency": "EUR"
   },
   {
@@ -5594,8 +5594,8 @@
     "B0854MW97N",
     "B0DJ1DGY6J"
    ],
-   "units": 22,
-   "sales": 179.64,
+   "units": 36,
+   "sales": 295.56,
    "currency": "EUR"
   },
   {
@@ -5609,8 +5609,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 2,
-   "sales": 180.48,
+   "units": 5,
+   "sales": 451.2,
    "currency": "SEK"
   },
   {
@@ -5625,8 +5625,8 @@
     "B072PPT9V3",
     "B0DMTJXH9W"
    ],
-   "units": 333,
-   "sales": 5391.64,
+   "units": 536,
+   "sales": 8686.3,
    "currency": "EUR"
   },
   {
@@ -5641,8 +5641,8 @@
     "B0F63Q4BLX",
     "B0F79C4Y9C"
    ],
-   "units": 1,
-   "sales": 75.99,
+   "units": 2,
+   "sales": 151.98,
    "currency": "PLN"
   },
   {
@@ -5658,8 +5658,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 15,
-   "sales": 273.18,
+   "units": 29,
+   "sales": 528.04,
    "currency": "EUR"
   },
   {
@@ -5707,8 +5707,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 1,
-   "sales": 203.29,
+   "units": 5,
+   "sales": 1016.45,
    "currency": "SEK"
   },
   {
@@ -5724,8 +5724,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 25,
-   "sales": 486.87,
+   "units": 57,
+   "sales": 1112.99,
    "currency": "EUR"
   },
   {
@@ -5739,8 +5739,8 @@
    "asins": [
     "B0DNTPCLRN"
    ],
-   "units": 17,
-   "sales": 127.5,
+   "units": 34,
+   "sales": 257.58,
    "currency": "EUR"
   },
   {
@@ -5769,8 +5769,8 @@
    "asins": [
     "B0DNTPCLRN"
    ],
-   "units": 5,
-   "sales": 42.7,
+   "units": 6,
+   "sales": 51.24,
    "currency": "EUR"
   },
   {
@@ -5784,8 +5784,8 @@
    "asins": [
     "B0DNTPCLRN"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 2,
+   "sales": 170.56,
    "currency": "SEK"
   },
   {
@@ -5817,8 +5817,8 @@
     "B0GT1BWV7W",
     "B0GT1C3GYC"
    ],
-   "units": 28,
-   "sales": 567.33,
+   "units": 46,
+   "sales": 927.78,
    "currency": "EUR"
   },
   {
@@ -5836,8 +5836,8 @@
     "B0GT1BWV7W",
     "B0GT1C3GYC"
    ],
-   "units": 52,
-   "sales": 933.15,
+   "units": 100,
+   "sales": 1808.22,
    "currency": "EUR"
   },
   {
@@ -5920,8 +5920,8 @@
     "B0GGJ4RNBC",
     "B0GGJ6VRCQ"
    ],
-   "units": 2,
-   "sales": 30.78,
+   "units": 0,
+   "sales": 0.0,
    "currency": "EUR",
    "discount": "12%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5937,8 +5937,8 @@
     "B0GGJ4RNBC",
     "B0GGJ6VRCQ"
    ],
-   "units": 4,
-   "sales": 59.48,
+   "units": 1,
+   "sales": 14.87,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5953,8 +5953,8 @@
    "asins": [
     "B0DNT4FNZ9"
    ],
-   "units": 6,
-   "sales": 92.88,
+   "units": 1,
+   "sales": 15.48,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5970,8 +5970,8 @@
     "B0933B1NKB",
     "B0933DBFMS"
    ],
-   "units": 7,
-   "sales": 41.23,
+   "units": 2,
+   "sales": 11.78,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5986,8 +5986,8 @@
    "asins": [
     "B0854MW97N"
    ],
-   "units": 4,
-   "sales": 26.2,
+   "units": 1,
+   "sales": 6.55,
    "currency": "EUR",
    "discount": "20%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6024,8 +6024,8 @@
     "B0DMTJXH9W",
     "B0FVGB9FHJ"
    ],
-   "units": 7,
-   "sales": 123.83,
+   "units": 1,
+   "sales": 17.55,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6061,8 +6061,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 1,
-   "sales": 7.31,
+   "units": 0,
+   "sales": 0.0,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6079,8 +6079,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 2,
-   "sales": 27.62,
+   "units": 0,
+   "sales": 0.0,
    "currency": "USD",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6113,8 +6113,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 13,
-   "sales": 110.37,
+   "units": 28,
+   "sales": 237.72,
    "currency": "GBP"
   },
   {
@@ -6129,8 +6129,8 @@
     "B072PPT9V3",
     "B0DMTJXH9W"
    ],
-   "units": 237,
-   "sales": 3623.73,
+   "units": 380,
+   "sales": 5810.2,
    "currency": "GBP"
   }
  ]
