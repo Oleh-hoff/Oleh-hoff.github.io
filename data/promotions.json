@@ -1,6 +1,6 @@
 {
  "source": "spapi-promotions",
- "generatedAt": "2026-12-07T22:45:51Z",
+ "generatedAt": "2026-12-08T23:35:04Z",
  "periodStart": "2026-09-07",
  "periodEnd": "2026-12-13",
  "searchFrom": "2026-07-29",
@@ -680,25 +680,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A13XLBCVGAY7LY",
-   "kind": "coupon",
-   "name": "Économisez 10 % sur Serrure magnetique pour enfants",
-   "m": "BE",
-   "start": "2026-09-03",
-   "end": "2026-09-17",
-   "asins": [
-    "B0DNT4FNZ9",
-    "B0FNX21TZF",
-    "B0GT1BWV7W",
-    "B0GT1C3GYC"
-   ],
-   "units": 21,
-   "sales": 319.97,
-   "currency": "EUR",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A72FCISDTL1MR",
    "kind": "coupon",
    "name": "Économisez 10 % sur Serrure magnetique pour enfants",
@@ -713,6 +694,25 @@
    ],
    "units": 39,
    "sales": 705.35,
+   "currency": "EUR",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A13XLBCVGAY7LY",
+   "kind": "coupon",
+   "name": "Économisez 10 % sur Serrure magnetique pour enfants",
+   "m": "BE",
+   "start": "2026-09-03",
+   "end": "2026-09-17",
+   "asins": [
+    "B0DNT4FNZ9",
+    "B0FNX21TZF",
+    "B0GT1BWV7W",
+    "B0GT1C3GYC"
+   ],
+   "units": 21,
+   "sales": 319.97,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1021,22 +1021,6 @@
    "currency": "EUR"
   },
   {
-   "id": "A1WFZZ7H8VH8RW",
-   "kind": "coupon",
-   "name": "Ahorra 15 % en 4X Almohadillas de Protección para Pared",
-   "m": "ES",
-   "start": "2026-09-17",
-   "end": "2026-09-17",
-   "asins": [
-    "B0DNTPCLRN"
-   ],
-   "units": 0,
-   "sales": 0.0,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A3GNXOVBZ7TGLH",
    "kind": "coupon",
    "name": "Ahorra 15 % en 4X Almohadillas de Protección para Pared",
@@ -1048,6 +1032,22 @@
    ],
    "units": 11,
    "sales": 67.24,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A1WFZZ7H8VH8RW",
+   "kind": "coupon",
+   "name": "Ahorra 15 % en 4X Almohadillas de Protección para Pared",
+   "m": "ES",
+   "start": "2026-09-17",
+   "end": "2026-09-17",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1784,22 +1784,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A16I7LI7B2L9Z7",
-   "kind": "coupon",
-   "name": "Save 10% on Baby Corner Protectors",
-   "m": "IE",
-   "start": "2026-10-01",
-   "end": "2026-10-09",
-   "asins": [
-    "B07PPXKJPQ"
-   ],
-   "units": 3,
-   "sales": 50.46,
-   "currency": "USD",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A20PCNIIK46NMK",
    "kind": "coupon",
    "name": "Save 10% on Baby Corner Protectors",
@@ -1815,6 +1799,22 @@
    ],
    "units": 4,
    "sales": 32.9,
+   "currency": "USD",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A16I7LI7B2L9Z7",
+   "kind": "coupon",
+   "name": "Save 10% on Baby Corner Protectors",
+   "m": "IE",
+   "start": "2026-10-01",
+   "end": "2026-10-09",
+   "asins": [
+    "B07PPXKJPQ"
+   ],
+   "units": 3,
+   "sales": 50.46,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1865,8 +1865,8 @@
    "units": 12,
    "sales": 175.55,
    "currency": "USD",
-   "discount": "100%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
+   "discount": "3",
+   "discountKind": "AMOUNT_OFF_LIST_PRICE"
   },
   {
    "id": "A2OM7PJZM4KO79",
@@ -2028,25 +2028,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A2SW6YMJX4GJPF",
-   "kind": "coupon",
-   "name": "Ahorra 15 % en nuestros productos",
-   "m": "ES",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B0D7QMZZDG",
-    "B0DNT4FNZ9",
-    "B0DNTPCLRN",
-    "B0FNX21TZF"
-   ],
-   "units": 33,
-   "sales": 486.41,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A7L77T7QQSU91",
    "kind": "coupon",
    "name": "Ahorra 15 % en nuestros productos",
@@ -2074,6 +2055,25 @@
    ],
    "units": 6,
    "sales": 103.76,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A2SW6YMJX4GJPF",
+   "kind": "coupon",
+   "name": "Ahorra 15 % en nuestros productos",
+   "m": "ES",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0D7QMZZDG",
+    "B0DNT4FNZ9",
+    "B0DNTPCLRN",
+    "B0FNX21TZF"
+   ],
+   "units": 33,
+   "sales": 486.41,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -2170,25 +2170,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A2OCJTR80IGO4D",
-   "kind": "coupon",
-   "name": "Spara 15 % på våra produkter",
-   "m": "SE",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B072PPT9V3",
-    "B0D7QMS49B",
-    "B0DMTMHVK4",
-    "B0FVG9MZR8"
-   ],
-   "units": 4,
-   "sales": 911.16,
-   "currency": "SEK",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A3OJC7OKAUHFX6",
    "kind": "coupon",
    "name": "Spara 15 % på våra produkter",
@@ -2209,34 +2190,21 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A3TBM20DMK6JJB",
+   "id": "A2OCJTR80IGO4D",
    "kind": "coupon",
-   "name": "Sparen Sie 15 % auf unsere Produkte",
-   "m": "DE",
+   "name": "Spara 15 % på våra produkter",
+   "m": "SE",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B07PPXKJPQ"
+    "B072PPT9V3",
+    "B0D7QMS49B",
+    "B0DMTMHVK4",
+    "B0FVG9MZR8"
    ],
-   "units": 31,
-   "sales": 534.09,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "A1O7KSGT34WEB4",
-   "kind": "coupon",
-   "name": "Sparen Sie 15 % auf unsere Produkte",
-   "m": "DE",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B0D7QMZZDG"
-   ],
-   "units": 2,
-   "sales": 24.26,
-   "currency": "EUR",
+   "units": 4,
+   "sales": 911.16,
+   "currency": "SEK",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
@@ -2273,6 +2241,38 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
+   "id": "AABRDH54D17QB",
+   "kind": "coupon",
+   "name": "Sparen Sie 15 % auf unsere Produkte",
+   "m": "DE",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A1O7KSGT34WEB4",
+   "kind": "coupon",
+   "name": "Sparen Sie 15 % auf unsere Produkte",
+   "m": "DE",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0D7QMZZDG"
+   ],
+   "units": 2,
+   "sales": 24.26,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
    "id": "A1FQVJ489YS0S1",
    "kind": "coupon",
    "name": "Sparen Sie 15 % auf unsere Produkte",
@@ -2296,17 +2296,17 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "AABRDH54D17QB",
+   "id": "A3TBM20DMK6JJB",
    "kind": "coupon",
    "name": "Sparen Sie 15 % auf unsere Produkte",
    "m": "DE",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B0DNTPCLRN"
+    "B07PPXKJPQ"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 31,
+   "sales": 534.09,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -4251,22 +4251,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A31VU0EYOBCCEF",
-   "kind": "coupon",
-   "name": "Save 7% on Serrure magnetique pour enfants",
-   "m": "BE",
-   "start": "2026-11-05",
-   "end": "2026-11-11",
-   "asins": [
-    "B0FNX21TZF"
-   ],
-   "units": 2,
-   "sales": 46.1,
-   "currency": "EUR",
-   "discount": "7%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A11ICNYJ8FWIVM",
    "kind": "coupon",
    "name": "Save 7% on Serrure magnetique pour enfants",
@@ -4282,6 +4266,22 @@
    ],
    "units": 21,
    "sales": 469.46,
+   "currency": "EUR",
+   "discount": "7%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A31VU0EYOBCCEF",
+   "kind": "coupon",
+   "name": "Save 7% on Serrure magnetique pour enfants",
+   "m": "BE",
+   "start": "2026-11-05",
+   "end": "2026-11-11",
+   "asins": [
+    "B0FNX21TZF"
+   ],
+   "units": 2,
+   "sales": 46.1,
    "currency": "EUR",
    "discount": "7%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5152,22 +5152,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A2FULLREMFB9LC",
-   "kind": "coupon",
-   "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
-   "m": "PL",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "asins": [
-    "B0DNTPCLRN"
-   ],
-   "units": 0,
-   "sales": 0.0,
-   "currency": "PLN",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A1HYOD9E7BSOCP",
    "kind": "coupon",
    "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
@@ -5179,6 +5163,22 @@
    ],
    "units": 1,
    "sales": 20.72,
+   "currency": "PLN",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A2FULLREMFB9LC",
+   "kind": "coupon",
+   "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
+   "m": "PL",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "PLN",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5373,8 +5373,8 @@
    "asins": [
     "B0DJ1DGY6J"
    ],
-   "units": 369,
-   "sales": 3137.14,
+   "units": 514,
+   "sales": 4365.04,
    "currency": "EUR"
   },
   {
@@ -5388,8 +5388,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 61,
-   "sales": 550.22,
+   "units": 92,
+   "sales": 829.84,
    "currency": "EUR"
   },
   {
@@ -5405,8 +5405,8 @@
     "B0DMTJXH9W",
     "B0FVGB9FHJ"
    ],
-   "units": 177,
-   "sales": 3318.92,
+   "units": 247,
+   "sales": 4611.12,
    "currency": "EUR"
   },
   {
@@ -5422,8 +5422,8 @@
     "B0DMTJXH9W",
     "B0FVGB9FHJ"
    ],
-   "units": 19,
-   "sales": 4629.94,
+   "units": 27,
+   "sales": 6509.94,
    "currency": "SEK"
   },
   {
@@ -5442,8 +5442,8 @@
     "B0FVG9MZR8",
     "B0FVGB9FHJ"
    ],
-   "units": 1,
-   "sales": 108.29,
+   "units": 4,
+   "sales": 371.24,
    "currency": "PLN"
   },
   {
@@ -5478,8 +5478,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 112,
-   "sales": 825.02,
+   "units": 170,
+   "sales": 1255.77,
    "currency": "EUR"
   },
   {
@@ -5510,8 +5510,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 2,
-   "sales": 21.83,
+   "units": 3,
+   "sales": 30.37,
    "currency": "EUR"
   },
   {
@@ -5525,8 +5525,8 @@
    "asins": [
     "B0DJ1DGY6J"
    ],
-   "units": 44,
-   "sales": 396.73,
+   "units": 64,
+   "sales": 577.83,
    "currency": "EUR"
   },
   {
@@ -5544,8 +5544,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 79,
-   "sales": 634.16,
+   "units": 112,
+   "sales": 893.54,
    "currency": "EUR"
   },
   {
@@ -5561,8 +5561,8 @@
     "B0F63Q4BLX",
     "B0F79C4Y9C"
    ],
-   "units": 11,
-   "sales": 219.67,
+   "units": 16,
+   "sales": 319.52,
    "currency": "EUR"
   },
   {
@@ -5578,8 +5578,8 @@
     "B0DMTJXH9W",
     "B0FVGB9FHJ"
    ],
-   "units": 31,
-   "sales": 614.96,
+   "units": 44,
+   "sales": 874.18,
    "currency": "EUR"
   },
   {
@@ -5594,8 +5594,8 @@
     "B0854MW97N",
     "B0DJ1DGY6J"
    ],
-   "units": 36,
-   "sales": 295.56,
+   "units": 45,
+   "sales": 371.13,
    "currency": "EUR"
   },
   {
@@ -5609,8 +5609,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 5,
-   "sales": 451.2,
+   "units": 7,
+   "sales": 631.68,
    "currency": "SEK"
   },
   {
@@ -5625,8 +5625,8 @@
     "B072PPT9V3",
     "B0DMTJXH9W"
    ],
-   "units": 536,
-   "sales": 8686.3,
+   "units": 734,
+   "sales": 11902.08,
    "currency": "EUR"
   },
   {
@@ -5658,8 +5658,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 29,
-   "sales": 528.04,
+   "units": 44,
+   "sales": 801.89,
    "currency": "EUR"
   },
   {
@@ -5707,8 +5707,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 5,
-   "sales": 1016.45,
+   "units": 8,
+   "sales": 1626.32,
    "currency": "SEK"
   },
   {
@@ -5724,8 +5724,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 57,
-   "sales": 1112.99,
+   "units": 86,
+   "sales": 1681.97,
    "currency": "EUR"
   },
   {
@@ -5739,8 +5739,8 @@
    "asins": [
     "B0DNTPCLRN"
    ],
-   "units": 34,
-   "sales": 257.58,
+   "units": 44,
+   "sales": 333.85,
    "currency": "EUR"
   },
   {
@@ -5769,8 +5769,8 @@
    "asins": [
     "B0DNTPCLRN"
    ],
-   "units": 6,
-   "sales": 51.24,
+   "units": 14,
+   "sales": 119.56,
    "currency": "EUR"
   },
   {
@@ -5799,8 +5799,8 @@
    "asins": [
     "B0DNTPCLRN"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 1,
+   "sales": 7.64,
    "currency": "EUR"
   },
   {
@@ -5817,8 +5817,8 @@
     "B0GT1BWV7W",
     "B0GT1C3GYC"
    ],
-   "units": 46,
-   "sales": 927.78,
+   "units": 64,
+   "sales": 1292.85,
    "currency": "EUR"
   },
   {
@@ -5836,8 +5836,8 @@
     "B0GT1BWV7W",
     "B0GT1C3GYC"
    ],
-   "units": 100,
-   "sales": 1808.22,
+   "units": 148,
+   "sales": 2652.22,
    "currency": "EUR"
   },
   {
@@ -5872,8 +5872,8 @@
     "B0GT1BWV7W",
     "B0GT1C3GYC"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 1,
+   "sales": 18.04,
    "currency": "EUR"
   },
   {
@@ -5903,8 +5903,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 3,
+   "sales": 23.85,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5920,8 +5920,8 @@
     "B0GGJ4RNBC",
     "B0GGJ6VRCQ"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 3,
+   "sales": 46.17,
    "currency": "EUR",
    "discount": "12%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5937,8 +5937,8 @@
     "B0GGJ4RNBC",
     "B0GGJ6VRCQ"
    ],
-   "units": 1,
-   "sales": 14.87,
+   "units": 5,
+   "sales": 74.35,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5953,8 +5953,8 @@
    "asins": [
     "B0DNT4FNZ9"
    ],
-   "units": 1,
-   "sales": 15.48,
+   "units": 8,
+   "sales": 123.84,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5970,8 +5970,8 @@
     "B0933B1NKB",
     "B0933DBFMS"
    ],
-   "units": 2,
-   "sales": 11.78,
+   "units": 20,
+   "sales": 118.46,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5986,8 +5986,8 @@
    "asins": [
     "B0854MW97N"
    ],
-   "units": 1,
-   "sales": 6.55,
+   "units": 5,
+   "sales": 32.75,
    "currency": "EUR",
    "discount": "20%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6006,26 +6006,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 0,
-   "sales": 0.0,
-   "currency": "USD",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "AXBMS9KQNJPMY",
-   "kind": "coupon",
-   "name": "Save 10% on Magnetic Cupboard Locks",
-   "m": "IE",
-   "start": "2026-12-03",
-   "end": "2026-12-07",
-   "asins": [
-    "B072PPT9V3",
-    "B0DMTJXH9W",
-    "B0FVGB9FHJ"
-   ],
    "units": 1,
-   "sales": 17.55,
+   "sales": 7.31,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6052,6 +6034,24 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
+   "id": "AXBMS9KQNJPMY",
+   "kind": "coupon",
+   "name": "Save 10% on Magnetic Cupboard Locks",
+   "m": "IE",
+   "start": "2026-12-03",
+   "end": "2026-12-07",
+   "asins": [
+    "B072PPT9V3",
+    "B0DMTJXH9W",
+    "B0FVGB9FHJ"
+   ],
+   "units": 15,
+   "sales": 264.23,
+   "currency": "USD",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
    "id": "A2YDZ9WNB3HVH4",
    "kind": "coupon",
    "name": "Save 10% on Wall Protection Pads for Stair Gates and Door Safety Gates",
@@ -6061,8 +6061,8 @@
    "asins": [
     "B08NCRRM6M"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 2,
+   "sales": 14.62,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6079,8 +6079,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 2,
+   "sales": 27.62,
    "currency": "USD",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6113,8 +6113,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 28,
-   "sales": 237.72,
+   "units": 36,
+   "sales": 305.64,
    "currency": "GBP"
   },
   {
@@ -6129,8 +6129,8 @@
     "B072PPT9V3",
     "B0DMTJXH9W"
    ],
-   "units": 380,
-   "sales": 5810.2,
+   "units": 517,
+   "sales": 7904.93,
    "currency": "GBP"
   }
  ]
