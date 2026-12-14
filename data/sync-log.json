@@ -2,112 +2,6 @@
  "version": 1,
  "entries": [
   {
-   "id": "41001685670-amazon-spapi-2026-10-30T04:13:31Z",
-   "source": "amazon-spapi",
-   "status": "ok",
-   "mode": "incremental",
-   "startedAt": "2026-10-30T04:13:31Z",
-   "finishedAt": "2026-10-30T04:17:51Z",
-   "message": "Получено 9738 проводок за 120 дн. (2026-01-01 — 2026-10-30).",
-   "stats": {
-    "pages": 70,
-    "events": 6981,
-    "rows": 9738,
-    "days": 120,
-    "periodStart": "2026-01-01",
-    "periodEnd": "2026-10-30",
-    "historyComplete": true,
-    "unknownTypes": [
-     "AmazonUpstreamProcessingFee",
-     "AmazonUpstreamStorageTransportationFee",
-     "GiftwrapChargeback"
-    ]
-   },
-   "error": null,
-   "runId": "41001685670",
-   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/41001685670",
-   "trigger": "schedule",
-   "durationSec": 260
-  },
-  {
-   "id": "41001685670-amazon-account-2026-10-30T04:17:52Z",
-   "source": "amazon-account",
-   "status": "ok",
-   "mode": "account-health",
-   "startedAt": "2026-10-30T04:17:52Z",
-   "finishedAt": "2026-10-30T04:18:20Z",
-   "message": "Проверок выполнено 5, с замечаниями 2.",
-   "stats": {
-    "checks": 5,
-    "warnings": 2,
-    "unavailable": 6
-   },
-   "error": null,
-   "runId": "41001685670",
-   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/41001685670",
-   "trigger": "schedule",
-   "durationSec": 28
-  },
-  {
-   "id": "41001685670-amazon-weekly-sales-2026-10-30T04:18:20Z",
-   "source": "amazon-weekly-sales",
-   "status": "ok",
-   "mode": "14w",
-   "startedAt": "2026-10-30T04:18:20Z",
-   "finishedAt": "2026-10-30T04:29:11Z",
-   "message": "Недельные продажи за 14 недель: 191141 шт. по 11 площадкам.",
-   "stats": {
-    "weeks": 14,
-    "rows": 2743,
-    "units": 191141,
-    "asins": 28,
-    "marketplaces": 11
-   },
-   "error": null,
-   "runId": "41001685670",
-   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/41001685670",
-   "trigger": "schedule",
-   "durationSec": 651
-  },
-  {
-   "id": "41001685670-amazon-promotions-2026-10-30T04:29:11Z",
-   "source": "amazon-promotions",
-   "status": "ok",
-   "mode": "10mp",
-   "startedAt": "2026-10-30T04:29:11Z",
-   "finishedAt": "2026-10-30T04:37:55Z",
-   "message": "Кампаний в окне: 430 (купонов 384, дилов 215).",
-   "stats": {
-    "campaigns": 430,
-    "coupons": 384,
-    "deals": 215,
-    "marketplaces": 10
-   },
-   "error": null,
-   "runId": "41001685670",
-   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/41001685670",
-   "trigger": "schedule",
-   "durationSec": 524
-  },
-  {
-   "id": "41001685670-amazon-fx-2026-10-30T04:37:55Z",
-   "source": "amazon-fx",
-   "status": "ok",
-   "mode": "ecb",
-   "startedAt": "2026-10-30T04:37:55Z",
-   "finishedAt": "2026-10-30T04:37:57Z",
-   "message": "Курсы ЕЦБ за 64 дней, валют 11.",
-   "stats": {
-    "rates": 64,
-    "days": 64
-   },
-   "error": null,
-   "runId": "41001685670",
-   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/41001685670",
-   "trigger": "schedule",
-   "durationSec": 2
-  },
-  {
    "id": "41074764759-amazon-spapi-2026-10-30T14:47:40Z",
    "source": "amazon-spapi",
    "status": "ok",
@@ -8467,7 +8361,116 @@
    "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/49041354416",
    "trigger": "schedule",
    "durationSec": 2
+  },
+  {
+   "id": "49203392872-amazon-spapi-2026-12-14T03:10:11Z",
+   "source": "amazon-spapi",
+   "status": "ok",
+   "mode": "incremental",
+   "startedAt": "2026-12-14T03:10:11Z",
+   "finishedAt": "2026-12-14T03:15:13Z",
+   "message": "Получено 13637 проводок за 165 дн. (2026-01-01 — 2026-12-14).",
+   "stats": {
+    "pages": 84,
+    "events": 8349,
+    "rows": 13637,
+    "days": 165,
+    "periodStart": "2026-01-01",
+    "periodEnd": "2026-12-14",
+    "historyComplete": true,
+    "unknownTypes": [
+     "AmazonUpstreamProcessingFee",
+     "AmazonUpstreamStorageTransportationFee",
+     "DigitalServicesFeeFBA-Correction",
+     "DigitalServicesFeeFBA-Reversal",
+     "ShippingChargeback-Correction",
+     "ShippingChargeback-Reversal"
+    ]
+   },
+   "error": null,
+   "runId": "49203392872",
+   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/49203392872",
+   "trigger": "schedule",
+   "durationSec": 302
+  },
+  {
+   "id": "49203392872-amazon-account-2026-12-14T03:15:13Z",
+   "source": "amazon-account",
+   "status": "ok",
+   "mode": "account-health",
+   "startedAt": "2026-12-14T03:15:13Z",
+   "finishedAt": "2026-12-14T03:15:42Z",
+   "message": "Проверок выполнено 5, с замечаниями 1.",
+   "stats": {
+    "checks": 5,
+    "warnings": 1,
+    "unavailable": 6
+   },
+   "error": null,
+   "runId": "49203392872",
+   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/49203392872",
+   "trigger": "schedule",
+   "durationSec": 29
+  },
+  {
+   "id": "49203392872-amazon-weekly-sales-2026-12-14T03:15:42Z",
+   "source": "amazon-weekly-sales",
+   "status": "ok",
+   "mode": "14w",
+   "startedAt": "2026-12-14T03:15:42Z",
+   "finishedAt": "2026-12-14T03:32:03Z",
+   "message": "Недельные продажи за 14 недель: 179909 шт. по 11 площадкам.",
+   "stats": {
+    "weeks": 14,
+    "rows": 2627,
+    "units": 179909,
+    "asins": 28,
+    "marketplaces": 11
+   },
+   "error": null,
+   "runId": "49203392872",
+   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/49203392872",
+   "trigger": "schedule",
+   "durationSec": 981
+  },
+  {
+   "id": "49203392872-amazon-promotions-2026-12-14T03:32:03Z",
+   "source": "amazon-promotions",
+   "status": "ok",
+   "mode": "10mp",
+   "startedAt": "2026-12-14T03:32:03Z",
+   "finishedAt": "2026-12-14T03:40:25Z",
+   "message": "Кампаний в окне: 376 (купонов 306, дилов 204).",
+   "stats": {
+    "campaigns": 376,
+    "coupons": 306,
+    "deals": 204,
+    "marketplaces": 10
+   },
+   "error": null,
+   "runId": "49203392872",
+   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/49203392872",
+   "trigger": "schedule",
+   "durationSec": 502
+  },
+  {
+   "id": "49203392872-amazon-fx-2026-12-14T03:40:25Z",
+   "source": "amazon-fx",
+   "status": "ok",
+   "mode": "ecb",
+   "startedAt": "2026-12-14T03:40:25Z",
+   "finishedAt": "2026-12-14T03:40:26Z",
+   "message": "Курсы ЕЦБ за 65 дней, валют 11.",
+   "stats": {
+    "rates": 65,
+    "days": 65
+   },
+   "error": null,
+   "runId": "49203392872",
+   "runUrl": "https://github.com/Oleh-hoff/Oleh-hoff.github.io/actions/runs/49203392872",
+   "trigger": "schedule",
+   "durationSec": 1
   }
  ],
- "updatedAt": "2026-12-13T00:28:06Z"
+ "updatedAt": "2026-12-14T03:40:26Z"
 }
