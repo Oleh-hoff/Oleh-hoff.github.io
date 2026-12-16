@@ -1,9 +1,9 @@
 {
  "source": "spapi-finances",
- "generatedAt": "2026-12-15T18:09:19Z",
+ "generatedAt": "2026-12-16T20:44:49Z",
  "complete": true,
  "periodStart": "2026-01-01",
- "periodEnd": "2026-12-15",
+ "periodEnd": "2026-12-16",
  "marketplaces": {
   "DE": "Amazon.de",
   "FR": "Amazon.fr",
@@ -107395,15 +107395,79 @@
    "currency": "EUR",
    "category": "fee_ads",
    "type": "Charge",
-   "amount": -3424.1
+   "amount": -1100.14
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "other",
+   "type": "DigitalServicesFeeFBA-Correction",
+   "amount": -0.54
   },
   {
    "date": "2026-12-12",
    "marketplace": "?",
    "currency": "GBP",
-   "category": "fee_ads",
-   "type": "Charge",
-   "amount": -501.06
+   "category": "other",
+   "type": "DigitalServicesFeeFBA-Correction",
+   "amount": -1.12
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "other",
+   "type": "DigitalServicesFeeFBA-Reversal",
+   "amount": 0.55
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "GBP",
+   "category": "other",
+   "type": "DigitalServicesFeeFBA-Reversal",
+   "amount": 1.41
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "fee_storage",
+   "type": "FBADisposalFee",
+   "amount": -82.17
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "GBP",
+   "category": "fee_storage",
+   "type": "FBADisposalFee",
+   "amount": -22.5
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "fee_inbound",
+   "type": "FBAInternationalInboundFreightFee",
+   "amount": -257.91
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "GBP",
+   "category": "fee_inbound",
+   "type": "FBAInternationalInboundFreightFee",
+   "amount": -25.0
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "fee_inbound",
+   "type": "FBAInternationalInboundFreightTaxAndDuty",
+   "amount": -17.43
   },
   {
    "date": "2026-12-12",
@@ -107419,31 +107483,39 @@
    "currency": "EUR",
    "category": "reimbursement",
    "type": "REVERSAL_REIMBURSEMENT",
-   "amount": 23.46
+   "amount": 4.43
   },
   {
    "date": "2026-12-12",
    "marketplace": "?",
    "currency": "EUR",
-   "category": "reimbursement",
-   "type": "WAREHOUSE_DAMAGE",
-   "amount": 1.92
+   "category": "other",
+   "type": "ShippingChargeback-Correction",
+   "amount": -294.92
   },
   {
    "date": "2026-12-12",
    "marketplace": "?",
    "currency": "GBP",
-   "category": "reimbursement",
-   "type": "WAREHOUSE_DAMAGE",
-   "amount": 4.05
+   "category": "other",
+   "type": "ShippingChargeback-Correction",
+   "amount": -51.65
   },
   {
    "date": "2026-12-12",
    "marketplace": "?",
    "currency": "EUR",
-   "category": "adjustment",
-   "type": "WAREHOUSE_LOST",
-   "amount": 3.85
+   "category": "other",
+   "type": "ShippingChargeback-Reversal",
+   "amount": 301.91
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "?",
+   "currency": "GBP",
+   "category": "other",
+   "type": "ShippingChargeback-Reversal",
+   "amount": 61.97
   },
   {
    "date": "2026-12-12",
@@ -107451,7 +107523,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -37.56
+   "amount": -32.15
   },
   {
    "date": "2026-12-12",
@@ -107459,7 +107531,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -45.49
+   "amount": -37.65
   },
   {
    "date": "2026-12-12",
@@ -107467,7 +107539,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 207.56
+   "amount": 174.98
   },
   {
    "date": "2026-12-12",
@@ -107499,7 +107571,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 43.58
+   "amount": 36.74
   },
   {
    "date": "2026-12-12",
@@ -107507,7 +107579,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -2715.97
+   "amount": -1587.16
   },
   {
    "date": "2026-12-12",
@@ -107515,7 +107587,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -3428.95
+   "amount": -2036.75
   },
   {
    "date": "2026-12-12",
@@ -107523,7 +107595,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 15254.65
+   "amount": 9013.49
   },
   {
    "date": "2026-12-12",
@@ -107531,7 +107603,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -169.32
+   "amount": -105.04
   },
   {
    "date": "2026-12-12",
@@ -107539,7 +107611,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 250.21
+   "amount": 156.33
   },
   {
    "date": "2026-12-12",
@@ -107547,7 +107619,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -138.34
+   "amount": -89.77
   },
   {
    "date": "2026-12-12",
@@ -107555,7 +107627,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 46.22
+   "amount": 29.87
   },
   {
    "date": "2026-12-12",
@@ -107563,7 +107635,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 2898.9
+   "amount": 1724.76
   },
   {
    "date": "2026-12-12",
@@ -107571,7 +107643,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -381.94
+   "amount": -227.25
   },
   {
    "date": "2026-12-12",
@@ -107579,7 +107651,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFee",
-   "amount": -11.43
+   "amount": -6.81
   },
   {
    "date": "2026-12-12",
@@ -107587,7 +107659,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -589.24
+   "amount": -344.16
   },
   {
    "date": "2026-12-12",
@@ -107595,7 +107667,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 1987.55
+   "amount": 1178.62
   },
   {
    "date": "2026-12-12",
@@ -107603,7 +107675,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -22.58
+   "amount": -15.32
   },
   {
    "date": "2026-12-12",
@@ -107611,7 +107683,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 17.07
+   "amount": 12.74
   },
   {
    "date": "2026-12-12",
@@ -107627,7 +107699,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 3.55
+   "amount": 2.62
   },
   {
    "date": "2026-12-12",
@@ -107635,7 +107707,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 412.87
+   "amount": 246.76
   },
   {
    "date": "2026-12-12",
@@ -107643,7 +107715,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -1039.98
+   "amount": -603.47
   },
   {
    "date": "2026-12-12",
@@ -107651,7 +107723,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFee",
-   "amount": -83.82
+   "amount": -48.61
   },
   {
    "date": "2026-12-12",
@@ -107659,7 +107731,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFeeFBA",
-   "amount": -0.53
+   "amount": -0.31
   },
   {
    "date": "2026-12-12",
@@ -107667,7 +107739,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -1685.26
+   "amount": -974.66
   },
   {
    "date": "2026-12-12",
@@ -107675,7 +107747,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 5207.19
+   "amount": 3018.35
   },
   {
    "date": "2026-12-12",
@@ -107683,7 +107755,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -49.15
+   "amount": -31.51
   },
   {
    "date": "2026-12-12",
@@ -107691,7 +107763,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 106.19
+   "amount": 62.32
   },
   {
    "date": "2026-12-12",
@@ -107699,7 +107771,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -77.28
+   "amount": -42.84
   },
   {
    "date": "2026-12-12",
@@ -107707,79 +107779,71 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
+   "amount": 12.43
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 601.2
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -237.98
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_other",
+   "type": "DigitalServicesFee",
+   "amount": -10.85
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -241.73
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 1258.41
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -23.77
+  },
+  {
+   "date": "2026-12-12",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
    "amount": 21.18
   },
   {
    "date": "2026-12-12",
-   "marketplace": "FR",
-   "currency": "EUR",
-   "category": "revenue_tax",
-   "type": "Tax",
-   "amount": 1039.35
-  },
-  {
-   "date": "2026-12-12",
-   "marketplace": "GB",
-   "currency": "GBP",
-   "category": "fee_referral",
-   "type": "Commission",
-   "amount": -390.19
-  },
-  {
-   "date": "2026-12-12",
-   "marketplace": "GB",
-   "currency": "GBP",
-   "category": "fee_other",
-   "type": "DigitalServicesFee",
-   "amount": -18.38
-  },
-  {
-   "date": "2026-12-12",
-   "marketplace": "GB",
-   "currency": "GBP",
-   "category": "fee_other",
-   "type": "DigitalServicesFeeFBA",
-   "amount": -0.09
-  },
-  {
-   "date": "2026-12-12",
-   "marketplace": "GB",
-   "currency": "GBP",
-   "category": "fee_fba",
-   "type": "FBAPerUnitFulfillmentFee",
-   "amount": -414.05
-  },
-  {
-   "date": "2026-12-12",
-   "marketplace": "GB",
-   "currency": "GBP",
-   "category": "revenue",
-   "type": "Principal",
-   "amount": 2100.28
-  },
-  {
-   "date": "2026-12-12",
-   "marketplace": "GB",
-   "currency": "GBP",
-   "category": "fee_other",
-   "type": "Promotion",
-   "amount": -36.49
-  },
-  {
-   "date": "2026-12-12",
-   "marketplace": "GB",
-   "currency": "GBP",
-   "category": "revenue_shipping",
-   "type": "ShippingCharge",
-   "amount": 41.8
-  },
-  {
-   "date": "2026-12-12",
    "marketplace": "GB",
    "currency": "GBP",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -16.32
+   "amount": -6.34
   },
   {
    "date": "2026-12-12",
@@ -107787,7 +107851,7 @@
    "currency": "GBP",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 8.27
+   "amount": 4.2
   },
   {
    "date": "2026-12-12",
@@ -107795,7 +107859,7 @@
    "currency": "GBP",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 420.27
+   "amount": 251.8
   },
   {
    "date": "2026-12-12",
@@ -107803,7 +107867,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -72.12
+   "amount": -57.18
   },
   {
    "date": "2026-12-12",
@@ -107811,7 +107875,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -70.35
+   "amount": -54.47
   },
   {
    "date": "2026-12-12",
@@ -107819,7 +107883,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 352.66
+   "amount": 277.91
   },
   {
    "date": "2026-12-12",
@@ -107827,7 +107891,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -37.18
+   "amount": -29.59
   },
   {
    "date": "2026-12-12",
@@ -107835,7 +107899,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 16.23
+   "amount": 12.98
   },
   {
    "date": "2026-12-12",
@@ -107851,7 +107915,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 3.73
+   "amount": 2.99
   },
   {
    "date": "2026-12-12",
@@ -107859,7 +107923,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 81.18
+   "amount": 63.97
   },
   {
    "date": "2026-12-12",
@@ -107867,7 +107931,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -431.53
+   "amount": -248.05
   },
   {
    "date": "2026-12-12",
@@ -107875,7 +107939,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFee",
-   "amount": -12.64
+   "amount": -7.15
   },
   {
    "date": "2026-12-12",
@@ -107883,7 +107947,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -703.0
+   "amount": -406.02
   },
   {
    "date": "2026-12-12",
@@ -107891,7 +107955,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 2170.9
+   "amount": 1254.0
   },
   {
    "date": "2026-12-12",
@@ -107899,7 +107963,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -30.03
+   "amount": -13.46
   },
   {
    "date": "2026-12-12",
@@ -107907,7 +107971,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 15.43
+   "amount": 4.46
   },
   {
    "date": "2026-12-12",
@@ -107915,7 +107979,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -8.42
+   "amount": -1.3
   },
   {
    "date": "2026-12-12",
@@ -107923,7 +107987,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 3.4
+   "amount": 0.99
   },
   {
    "date": "2026-12-12",
@@ -107931,7 +107995,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 462.19
+   "amount": 260.37
   },
   {
    "date": "2026-12-12",
@@ -107939,7 +108003,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -78.12
+   "amount": -57.24
   },
   {
    "date": "2026-12-12",
@@ -107947,7 +108011,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -101.35
+   "amount": -69.01
   },
   {
    "date": "2026-12-12",
@@ -107955,7 +108019,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 416.61
+   "amount": 295.71
   },
   {
    "date": "2026-12-12",
@@ -107963,7 +108027,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -13.28
+   "amount": -10.79
   },
   {
    "date": "2026-12-12",
@@ -107971,7 +108035,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 13.41
+   "amount": 11.37
   },
   {
    "date": "2026-12-12",
@@ -107987,7 +108051,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 2.86
+   "amount": 2.41
   },
   {
    "date": "2026-12-12",
@@ -107995,7 +108059,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 80.0
+   "amount": 62.05
   },
   {
    "date": "2026-12-12",
@@ -108003,7 +108067,7 @@
    "currency": "PLN",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -22.07
+   "amount": -10.17
   },
   {
    "date": "2026-12-12",
@@ -108011,7 +108075,7 @@
    "currency": "PLN",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -10.39
+   "amount": -6.25
   },
   {
    "date": "2026-12-12",
@@ -108019,7 +108083,7 @@
    "currency": "PLN",
    "category": "revenue",
    "type": "Principal",
-   "amount": 167.99
+   "amount": 86.7
   },
   {
    "date": "2026-12-12",
@@ -108027,7 +108091,7 @@
    "currency": "PLN",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 38.65
+   "amount": 19.95
   },
   {
    "date": "2026-12-12",
@@ -108035,7 +108099,7 @@
    "currency": "SEK",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -796.64
+   "amount": -686.17
   },
   {
    "date": "2026-12-12",
@@ -108043,7 +108107,7 @@
    "currency": "SEK",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -945.0
+   "amount": -767.79
   },
   {
    "date": "2026-12-12",
@@ -108051,7 +108115,7 @@
    "currency": "SEK",
    "category": "revenue",
    "type": "Principal",
-   "amount": 3719.46
+   "amount": 3151.66
   },
   {
    "date": "2026-12-12",
@@ -108059,7 +108123,7 @@
    "currency": "SEK",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -86.77
+   "amount": -73.72
   },
   {
    "date": "2026-12-12",
@@ -108067,7 +108131,7 @@
    "currency": "SEK",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 77.16
+   "amount": 66.72
   },
   {
    "date": "2026-12-12",
@@ -108083,7 +108147,7 @@
    "currency": "SEK",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 19.28
+   "amount": 16.67
   },
   {
    "date": "2026-12-12",
@@ -108091,7 +108155,7 @@
    "currency": "SEK",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 929.89
+   "amount": 787.94
   },
   {
    "date": "2026-12-13",
@@ -109579,7 +109643,7 @@
    "currency": "EUR",
    "category": "fee_ads",
    "type": "Charge",
-   "amount": -2202.86
+   "amount": -3430.87
   },
   {
    "date": "2026-12-15",
@@ -109595,7 +109659,7 @@
    "currency": "EUR",
    "category": "reimbursement",
    "type": "REVERSAL_REIMBURSEMENT",
-   "amount": 9.0
+   "amount": 11.83
   },
   {
    "date": "2026-12-15",
@@ -109611,7 +109675,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -27.15
+   "amount": -59.31
   },
   {
    "date": "2026-12-15",
@@ -109619,7 +109683,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -29.02
+   "amount": -66.19
   },
   {
    "date": "2026-12-15",
@@ -109627,7 +109691,39 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 132.78
+   "amount": 296.45
+  },
+  {
+   "date": "2026-12-15",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -5.98
+  },
+  {
+   "date": "2026-12-15",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 13.58
+  },
+  {
+   "date": "2026-12-15",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "ShippingChargeback",
+   "amount": -10.39
+  },
+  {
+   "date": "2026-12-15",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 2.86
   },
   {
    "date": "2026-12-15",
@@ -109635,7 +109731,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 27.88
+   "amount": 62.24
   },
   {
    "date": "2026-12-15",
@@ -109643,7 +109739,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -1150.37
+   "amount": -2830.47
   },
   {
    "date": "2026-12-15",
@@ -109651,7 +109747,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -1435.33
+   "amount": -3501.48
   },
   {
    "date": "2026-12-15",
@@ -109659,7 +109755,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 6467.02
+   "amount": 15934.4
   },
   {
    "date": "2026-12-15",
@@ -109667,7 +109763,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -73.91
+   "amount": -187.47
   },
   {
    "date": "2026-12-15",
@@ -109675,7 +109771,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 134.47
+   "amount": 308.58
   },
   {
    "date": "2026-12-15",
@@ -109683,7 +109779,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -86.76
+   "amount": -178.72
   },
   {
    "date": "2026-12-15",
@@ -109691,7 +109787,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 23.85
+   "amount": 55.26
   },
   {
    "date": "2026-12-15",
@@ -109699,7 +109795,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 1195.44
+   "amount": 2953.58
   },
   {
    "date": "2026-12-15",
@@ -109707,7 +109803,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -129.95
+   "amount": -293.26
   },
   {
    "date": "2026-12-15",
@@ -109715,7 +109811,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFee",
-   "amount": -3.91
+   "amount": -8.62
   },
   {
    "date": "2026-12-15",
@@ -109723,7 +109819,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -203.87
+   "amount": -451.89
   },
   {
    "date": "2026-12-15",
@@ -109731,7 +109827,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 690.93
+   "amount": 1546.11
   },
   {
    "date": "2026-12-15",
@@ -109739,7 +109835,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -5.59
+   "amount": -14.8
   },
   {
    "date": "2026-12-15",
@@ -109747,7 +109843,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 7.06
+   "amount": 14.63
   },
   {
    "date": "2026-12-15",
@@ -109763,7 +109859,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 1.52
+   "amount": 3.16
   },
   {
    "date": "2026-12-15",
@@ -109771,7 +109867,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 140.61
+   "amount": 317.17
   },
   {
    "date": "2026-12-15",
@@ -109779,7 +109875,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -455.61
+   "amount": -1049.25
   },
   {
    "date": "2026-12-15",
@@ -109787,7 +109883,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFee",
-   "amount": -38.96
+   "amount": -91.47
   },
   {
    "date": "2026-12-15",
@@ -109795,7 +109891,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFeeFBA",
-   "amount": -0.31
+   "amount": -0.61
   },
   {
    "date": "2026-12-15",
@@ -109803,7 +109899,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -819.07
+   "amount": -1926.05
   },
   {
    "date": "2026-12-15",
@@ -109811,7 +109907,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 2311.25
+   "amount": 5306.05
   },
   {
    "date": "2026-12-15",
@@ -109819,7 +109915,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -24.87
+   "amount": -39.03
   },
   {
    "date": "2026-12-15",
@@ -109827,7 +109923,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 55.19
+   "amount": 124.49
   },
   {
    "date": "2026-12-15",
@@ -109835,7 +109931,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -40.3
+   "amount": -108.31
   },
   {
    "date": "2026-12-15",
@@ -109843,7 +109939,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 10.6
+   "amount": 24.32
   },
   {
    "date": "2026-12-15",
@@ -109851,7 +109947,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 450.18
+   "amount": 1044.71
   },
   {
    "date": "2026-12-15",
@@ -109859,7 +109955,7 @@
    "currency": "GBP",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -163.56
+   "amount": -487.3
   },
   {
    "date": "2026-12-15",
@@ -109867,7 +109963,7 @@
    "currency": "GBP",
    "category": "fee_other",
    "type": "DigitalServicesFee",
-   "amount": -7.73
+   "amount": -22.48
   },
   {
    "date": "2026-12-15",
@@ -109875,7 +109971,7 @@
    "currency": "GBP",
    "category": "fee_other",
    "type": "DigitalServicesFeeFBA",
-   "amount": -0.06
+   "amount": -0.22
   },
   {
    "date": "2026-12-15",
@@ -109883,7 +109979,7 @@
    "currency": "GBP",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -182.02
+   "amount": -517.7
   },
   {
    "date": "2026-12-15",
@@ -109891,7 +109987,7 @@
    "currency": "GBP",
    "category": "revenue",
    "type": "Principal",
-   "amount": 887.5
+   "amount": 2583.88
   },
   {
    "date": "2026-12-15",
@@ -109899,7 +109995,7 @@
    "currency": "GBP",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -8.51
+   "amount": -22.09
   },
   {
    "date": "2026-12-15",
@@ -109907,7 +110003,7 @@
    "currency": "GBP",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 11.23
+   "amount": 33.92
   },
   {
    "date": "2026-12-15",
@@ -109915,7 +110011,7 @@
    "currency": "GBP",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -4.16
+   "amount": -15.52
   },
   {
    "date": "2026-12-15",
@@ -109923,7 +110019,7 @@
    "currency": "GBP",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 2.27
+   "amount": 6.79
   },
   {
    "date": "2026-12-15",
@@ -109931,7 +110027,7 @@
    "currency": "GBP",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 177.61
+   "amount": 517.09
   },
   {
    "date": "2026-12-15",
@@ -109939,7 +110035,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -20.31
+   "amount": -61.06
   },
   {
    "date": "2026-12-15",
@@ -109947,7 +110043,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -20.26
+   "amount": -73.68
   },
   {
    "date": "2026-12-15",
@@ -109955,7 +110051,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 102.38
+   "amount": 303.88
   },
   {
    "date": "2026-12-15",
@@ -109963,7 +110059,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -8.17
+   "amount": -22.14
   },
   {
    "date": "2026-12-15",
@@ -109971,7 +110067,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 3.8
+   "amount": 13.2
   },
   {
    "date": "2026-12-15",
@@ -109987,7 +110083,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 0.86
+   "amount": 3.03
   },
   {
    "date": "2026-12-15",
@@ -109995,7 +110091,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 23.57
+   "amount": 69.94
   },
   {
    "date": "2026-12-15",
@@ -110003,7 +110099,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -163.77
+   "amount": -362.9
   },
   {
    "date": "2026-12-15",
@@ -110011,7 +110107,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "DigitalServicesFee",
-   "amount": -4.86
+   "amount": -10.85
   },
   {
    "date": "2026-12-15",
@@ -110019,7 +110115,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -279.37
+   "amount": -626.08
   },
   {
    "date": "2026-12-15",
@@ -110027,7 +110123,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 823.23
+   "amount": 1838.49
   },
   {
    "date": "2026-12-15",
@@ -110035,7 +110131,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -11.58
+   "amount": -23.64
   },
   {
    "date": "2026-12-15",
@@ -110043,7 +110139,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 14.73
+   "amount": 27.64
   },
   {
    "date": "2026-12-15",
@@ -110051,7 +110147,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -7.78
+   "amount": -14.11
   },
   {
    "date": "2026-12-15",
@@ -110059,7 +110155,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 3.23
+   "amount": 6.07
   },
   {
    "date": "2026-12-15",
@@ -110067,7 +110163,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 172.65
+   "amount": 392.62
   },
   {
    "date": "2026-12-15",
@@ -110075,7 +110171,7 @@
    "currency": "EUR",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -20.54
+   "amount": -133.23
   },
   {
    "date": "2026-12-15",
@@ -110083,7 +110179,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -34.32
+   "amount": -184.75
   },
   {
    "date": "2026-12-15",
@@ -110091,7 +110187,7 @@
    "currency": "EUR",
    "category": "revenue",
    "type": "Principal",
-   "amount": 118.23
+   "amount": 697.39
   },
   {
    "date": "2026-12-15",
@@ -110099,7 +110195,7 @@
    "currency": "EUR",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -4.72
+   "amount": -16.73
   },
   {
    "date": "2026-12-15",
@@ -110107,7 +110203,7 @@
    "currency": "EUR",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 4.25
+   "amount": 20.75
   },
   {
    "date": "2026-12-15",
@@ -110115,7 +110211,7 @@
    "currency": "EUR",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -0.44
+   "amount": -9.12
   },
   {
    "date": "2026-12-15",
@@ -110123,7 +110219,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 0.91
+   "amount": 4.39
   },
   {
    "date": "2026-12-15",
@@ -110131,7 +110227,7 @@
    "currency": "EUR",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 24.8
+   "amount": 146.32
   },
   {
    "date": "2026-12-15",
@@ -110139,7 +110235,7 @@
    "currency": "PLN",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -30.98
+   "amount": -62.9
   },
   {
    "date": "2026-12-15",
@@ -110147,7 +110243,7 @@
    "currency": "PLN",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -10.83
+   "amount": -23.47
   },
   {
    "date": "2026-12-15",
@@ -110155,7 +110251,7 @@
    "currency": "PLN",
    "category": "revenue",
    "type": "Principal",
-   "amount": 217.59
+   "amount": 446.17
   },
   {
    "date": "2026-12-15",
@@ -110187,7 +110283,7 @@
    "currency": "PLN",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 50.05
+   "amount": 102.63
   },
   {
    "date": "2026-12-15",
@@ -110195,7 +110291,7 @@
    "currency": "SEK",
    "category": "fee_referral",
    "type": "Commission",
-   "amount": -238.13
+   "amount": -677.26
   },
   {
    "date": "2026-12-15",
@@ -110203,7 +110299,7 @@
    "currency": "SEK",
    "category": "fee_fba",
    "type": "FBAPerUnitFulfillmentFee",
-   "amount": -396.59
+   "amount": -1043.95
   },
   {
    "date": "2026-12-15",
@@ -110211,7 +110307,7 @@
    "currency": "SEK",
    "category": "revenue",
    "type": "Principal",
-   "amount": 1177.39
+   "amount": 3250.23
   },
   {
    "date": "2026-12-15",
@@ -110219,7 +110315,7 @@
    "currency": "SEK",
    "category": "fee_other",
    "type": "Promotion",
-   "amount": -73.49
+   "amount": -126.57
   },
   {
    "date": "2026-12-15",
@@ -110227,7 +110323,7 @@
    "currency": "SEK",
    "category": "revenue_shipping",
    "type": "ShippingCharge",
-   "amount": 98.0
+   "amount": 283.66
   },
   {
    "date": "2026-12-15",
@@ -110235,7 +110331,7 @@
    "currency": "SEK",
    "category": "fee_fba",
    "type": "ShippingChargeback",
-   "amount": -46.65
+   "amount": -217.06
   },
   {
    "date": "2026-12-15",
@@ -110243,7 +110339,7 @@
    "currency": "SEK",
    "category": "revenue_tax",
    "type": "ShippingTax",
-   "amount": 24.49
+   "amount": 70.91
   },
   {
    "date": "2026-12-15",
@@ -110251,7 +110347,647 @@
    "currency": "SEK",
    "category": "revenue_tax",
    "type": "Tax",
-   "amount": 294.37
+   "amount": 812.6
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "adjustment",
+   "type": "COMPENSATED_CLAWBACK",
+   "amount": -16.84
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "fee_ads",
+   "type": "Charge",
+   "amount": -3889.98
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "?",
+   "currency": "GBP",
+   "category": "fee_ads",
+   "type": "Charge",
+   "amount": -500.23
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "adjustment",
+   "type": "MISSING_FROM_INBOUND",
+   "amount": 13.92
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "?",
+   "currency": "EUR",
+   "category": "reimbursement",
+   "type": "REVERSAL_REIMBURSEMENT",
+   "amount": 56.43
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "?",
+   "currency": "GBP",
+   "category": "reimbursement",
+   "type": "REVERSAL_REIMBURSEMENT",
+   "amount": 16.73
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -28.15
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -33.67
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 145.43
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -10.22
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 8.44
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 1.78
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "BE",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 28.77
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -2090.12
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -2509.33
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 11461.87
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -190.37
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 312.84
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "ShippingChargeback",
+   "amount": -181.65
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 57.1
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "DE",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 2170.7
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -273.17
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "DigitalServicesFee",
+   "amount": -8.1
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -481.76
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 1515.52
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -16.21
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 16.57
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "ShippingChargeback",
+   "amount": -10.77
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 3.52
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "ES",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 315.26
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -647.82
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "DigitalServicesFee",
+   "amount": -56.05
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -1166.88
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 3282.64
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -29.57
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 72.41
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "ShippingChargeback",
+   "amount": -55.85
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 13.7
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "FR",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 647.84
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -216.09
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_other",
+   "type": "DigitalServicesFee",
+   "amount": -9.99
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_other",
+   "type": "DigitalServicesFeeFBA",
+   "amount": -0.2
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -240.6
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 1252.39
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -19.75
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 23.92
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "fee_fba",
+   "type": "ShippingChargeback",
+   "amount": -7.48
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 4.8
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "GB",
+   "currency": "GBP",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 250.49
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IE",
+   "currency": "EUR",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -50.6
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IE",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -63.9
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IE",
+   "currency": "EUR",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 245.39
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IE",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -26.03
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IE",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 9.95
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IE",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 2.28
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IE",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 56.48
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -416.37
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "DigitalServicesFee",
+   "amount": -12.2
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -717.18
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 2146.43
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -31.38
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 27.36
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "ShippingChargeback",
+   "amount": -13.61
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 5.84
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "IT",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 463.56
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "NL",
+   "currency": "EUR",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -80.88
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "NL",
+   "currency": "EUR",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -97.66
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "NL",
+   "currency": "EUR",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 403.24
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "NL",
+   "currency": "EUR",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -9.53
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "NL",
+   "currency": "EUR",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 7.85
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "NL",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 1.68
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "NL",
+   "currency": "EUR",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 84.66
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "fee_referral",
+   "type": "Commission",
+   "amount": -646.68
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "fee_fba",
+   "type": "FBAPerUnitFulfillmentFee",
+   "amount": -896.7
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "revenue",
+   "type": "Principal",
+   "amount": 3152.04
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "fee_other",
+   "type": "Promotion",
+   "amount": -66.97
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "revenue_shipping",
+   "type": "ShippingCharge",
+   "amount": 79.42
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "fee_fba",
+   "type": "ShippingChargeback",
+   "amount": -31.5
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "revenue_tax",
+   "type": "ShippingTax",
+   "amount": 19.84
+  },
+  {
+   "date": "2026-12-16",
+   "marketplace": "SE",
+   "currency": "SEK",
+   "category": "revenue_tax",
+   "type": "Tax",
+   "amount": 788.05
   }
  ]
 }
