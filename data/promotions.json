@@ -1,6 +1,6 @@
 {
  "source": "spapi-promotions",
- "generatedAt": "2026-12-18T04:32:25Z",
+ "generatedAt": "2026-12-18T17:48:45Z",
  "periodStart": "2026-09-14",
  "periodEnd": "2026-12-20",
  "searchFrom": "2026-08-05",
@@ -335,25 +335,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A72FCISDTL1MR",
-   "kind": "coupon",
-   "name": "Économisez 10 % sur Serrure magnetique pour enfants",
-   "m": "BE",
-   "start": "2026-09-03",
-   "end": "2026-09-17",
-   "asins": [
-    "B072PPT9V3",
-    "B07JZCWJMW",
-    "B0DMTJXH9W",
-    "B0DMTMHVK4"
-   ],
-   "units": 39,
-   "sales": 705.35,
-   "currency": "EUR",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A13XLBCVGAY7LY",
    "kind": "coupon",
    "name": "Économisez 10 % sur Serrure magnetique pour enfants",
@@ -368,6 +349,25 @@
    ],
    "units": 21,
    "sales": 319.97,
+   "currency": "EUR",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A72FCISDTL1MR",
+   "kind": "coupon",
+   "name": "Économisez 10 % sur Serrure magnetique pour enfants",
+   "m": "BE",
+   "start": "2026-09-03",
+   "end": "2026-09-17",
+   "asins": [
+    "B072PPT9V3",
+    "B07JZCWJMW",
+    "B0DMTJXH9W",
+    "B0DMTMHVK4"
+   ],
+   "units": 39,
+   "sales": 705.35,
    "currency": "EUR",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1407,22 +1407,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A3QI8N3SLB4BLG",
-   "kind": "coupon",
-   "name": "Bespaar 5% op Stopcontactbeveiliging met Draaimechanisme",
-   "m": "NL",
-   "start": "2026-10-01",
-   "end": "2026-10-07",
-   "asins": [
-    "B0854MW97N"
-   ],
-   "units": 6,
-   "sales": 44.7,
-   "currency": "EUR",
-   "discount": "5%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A2K6DSI014OIM3",
    "kind": "coupon",
    "name": "Bespaar 5% op Stopcontactbeveiliging met Draaimechanisme",
@@ -1434,6 +1418,22 @@
    ],
    "units": 20,
    "sales": 148.95,
+   "currency": "EUR",
+   "discount": "5%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A3QI8N3SLB4BLG",
+   "kind": "coupon",
+   "name": "Bespaar 5% op Stopcontactbeveiliging met Draaimechanisme",
+   "m": "NL",
+   "start": "2026-10-01",
+   "end": "2026-10-07",
+   "asins": [
+    "B0854MW97N"
+   ],
+   "units": 6,
+   "sales": 44.7,
    "currency": "EUR",
    "discount": "5%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1734,17 +1734,26 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A3A4ZO3UKUI304",
+   "id": "A309MVI3S5X035",
    "kind": "coupon",
    "name": "Bespaar 15% op onze producten",
    "m": "NL",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B0854MW97N"
+    "B072PPT9V3",
+    "B07JZCWJMW",
+    "B0933B1NKB",
+    "B0D7QMZZDG",
+    "B0DMTJXH9W",
+    "B0DMTMHVK4",
+    "B0DNT4FNZ9",
+    "B0DNTPCLRN",
+    "B0FNX21TZF",
+    "B0GQVR12BX"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 14,
+   "sales": 198.65,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1766,26 +1775,17 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A309MVI3S5X035",
+   "id": "A3A4ZO3UKUI304",
    "kind": "coupon",
    "name": "Bespaar 15% op onze producten",
    "m": "NL",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B072PPT9V3",
-    "B07JZCWJMW",
-    "B0933B1NKB",
-    "B0D7QMZZDG",
-    "B0DMTJXH9W",
-    "B0DMTMHVK4",
-    "B0DNT4FNZ9",
-    "B0DNTPCLRN",
-    "B0FNX21TZF",
-    "B0GQVR12BX"
+    "B0854MW97N"
    ],
-   "units": 14,
-   "sales": 198.65,
+   "units": 0,
+   "sales": 0.0,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1864,17 +1864,24 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "AABRDH54D17QB",
+   "id": "A1FQVJ489YS0S1",
    "kind": "coupon",
    "name": "Sparen Sie 15 % auf unsere Produkte",
    "m": "DE",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B0DNTPCLRN"
+    "B07JZCWJMW",
+    "B0854MW97N",
+    "B0DJ1DGY6J",
+    "B0DMTJXH9W",
+    "B0DMTMHVK4",
+    "B0FNX21TZF",
+    "B0FVG9MZR8",
+    "B0GGJ4RNBC"
    ],
-   "units": 0,
-   "sales": 0.0,
+   "units": 516,
+   "sales": 6015.94,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1896,22 +1903,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A14O24LHO99UMM",
-   "kind": "coupon",
-   "name": "Sparen Sie 15 % auf unsere Produkte",
-   "m": "DE",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B072PPT9V3"
-   ],
-   "units": 193,
-   "sales": 2757.29,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A1O7KSGT34WEB4",
    "kind": "coupon",
    "name": "Sparen Sie 15 % auf unsere Produkte",
@@ -1928,24 +1919,33 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A1FQVJ489YS0S1",
+   "id": "A14O24LHO99UMM",
    "kind": "coupon",
    "name": "Sparen Sie 15 % auf unsere Produkte",
    "m": "DE",
    "start": "2026-10-06",
    "end": "2026-10-07",
    "asins": [
-    "B07JZCWJMW",
-    "B0854MW97N",
-    "B0DJ1DGY6J",
-    "B0DMTJXH9W",
-    "B0DMTMHVK4",
-    "B0FNX21TZF",
-    "B0FVG9MZR8",
-    "B0GGJ4RNBC"
+    "B072PPT9V3"
    ],
-   "units": 516,
-   "sales": 6015.94,
+   "units": 193,
+   "sales": 2757.29,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "AABRDH54D17QB",
+   "kind": "coupon",
+   "name": "Sparen Sie 15 % auf unsere Produkte",
+   "m": "DE",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -1987,22 +1987,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A1J9GEJK25K2MZ",
-   "kind": "coupon",
-   "name": "Économisez 15 % sur nos produits",
-   "m": "FR",
-   "start": "2026-10-06",
-   "end": "2026-10-07",
-   "asins": [
-    "B0933B1NKB"
-   ],
-   "units": 5,
-   "sales": 35.35,
-   "currency": "EUR",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A3ANNHL14040LV",
    "kind": "coupon",
    "name": "Économisez 15 % sur nos produits",
@@ -2014,6 +1998,22 @@
    ],
    "units": 2,
    "sales": 14.14,
+   "currency": "EUR",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A1J9GEJK25K2MZ",
+   "kind": "coupon",
+   "name": "Économisez 15 % sur nos produits",
+   "m": "FR",
+   "start": "2026-10-06",
+   "end": "2026-10-07",
+   "asins": [
+    "B0933B1NKB"
+   ],
+   "units": 5,
+   "sales": 35.35,
    "currency": "EUR",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -2435,22 +2435,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "ABY6TVSZNTU88",
-   "kind": "coupon",
-   "name": "Save 15% on wall protection gliders",
-   "m": "IE",
-   "start": "2026-10-09",
-   "end": "2026-10-16",
-   "asins": [
-    "B0DNTPCLRN"
-   ],
-   "units": 1,
-   "sales": 6.21,
-   "currency": "USD",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "AUXCNRHWU0PEL",
    "kind": "coupon",
    "name": "Save 15% on wall protection gliders",
@@ -2462,6 +2446,22 @@
    ],
    "units": 0,
    "sales": 0.0,
+   "currency": "USD",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "ABY6TVSZNTU88",
+   "kind": "coupon",
+   "name": "Save 15% on wall protection gliders",
+   "m": "IE",
+   "start": "2026-10-09",
+   "end": "2026-10-16",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 1,
+   "sales": 6.21,
    "currency": "USD",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -3093,6 +3093,22 @@
    "discountKind": "AMOUNT_OFF_LIST_PRICE"
   },
   {
+   "id": "A2Z4MOVMZELR4L",
+   "kind": "coupon",
+   "name": "Save 10% on Baby Corner Protectors",
+   "m": "IE",
+   "start": "2026-10-21",
+   "end": "2026-10-28",
+   "asins": [
+    "B07PPXKJPQ"
+   ],
+   "units": 1,
+   "sales": 16.82,
+   "currency": "USD",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
    "id": "A2UDTYS2HV0DC1",
    "kind": "coupon",
    "name": "Save 10% on Baby Corner Protectors",
@@ -3107,22 +3123,6 @@
    ],
    "units": 6,
    "sales": 43.86,
-   "currency": "USD",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "A2Z4MOVMZELR4L",
-   "kind": "coupon",
-   "name": "Save 10% on Baby Corner Protectors",
-   "m": "IE",
-   "start": "2026-10-21",
-   "end": "2026-10-28",
-   "asins": [
-    "B07PPXKJPQ"
-   ],
-   "units": 1,
-   "sales": 16.82,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -3455,6 +3455,22 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
+   "id": "AL91QOPMX9W1S",
+   "kind": "coupon",
+   "name": "Save 10% on Baby Corner Protectors",
+   "m": "IE",
+   "start": "2026-10-30",
+   "end": "2026-11-03",
+   "asins": [
+    "B07PPXKJPQ"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "USD",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
    "id": "A1XZM1LK319F9B",
    "kind": "coupon",
    "name": "Save 10% on Baby Corner Protectors",
@@ -3468,22 +3484,6 @@
    ],
    "units": 5,
    "sales": 40.21,
-   "currency": "USD",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "AL91QOPMX9W1S",
-   "kind": "coupon",
-   "name": "Save 10% on Baby Corner Protectors",
-   "m": "IE",
-   "start": "2026-10-30",
-   "end": "2026-11-03",
-   "asins": [
-    "B07PPXKJPQ"
-   ],
-   "units": 0,
-   "sales": 0.0,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -3906,6 +3906,22 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
+   "id": "A31VU0EYOBCCEF",
+   "kind": "coupon",
+   "name": "Save 7% on Serrure magnetique pour enfants",
+   "m": "BE",
+   "start": "2026-11-05",
+   "end": "2026-11-11",
+   "asins": [
+    "B0FNX21TZF"
+   ],
+   "units": 2,
+   "sales": 46.1,
+   "currency": "EUR",
+   "discount": "7%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
    "id": "A11ICNYJ8FWIVM",
    "kind": "coupon",
    "name": "Save 7% on Serrure magnetique pour enfants",
@@ -3921,22 +3937,6 @@
    ],
    "units": 21,
    "sales": 469.46,
-   "currency": "EUR",
-   "discount": "7%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "A31VU0EYOBCCEF",
-   "kind": "coupon",
-   "name": "Save 7% on Serrure magnetique pour enfants",
-   "m": "BE",
-   "start": "2026-11-05",
-   "end": "2026-11-11",
-   "asins": [
-    "B0FNX21TZF"
-   ],
-   "units": 2,
-   "sales": 46.1,
    "currency": "EUR",
    "discount": "7%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -4007,23 +4007,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A10FTXQWQSU06C",
-   "kind": "coupon",
-   "name": "Save 14% on Magnetic Child Lock",
-   "m": "NL",
-   "start": "2026-11-11",
-   "end": "2026-11-11",
-   "asins": [
-    "B0DNT4FNZ9",
-    "B0FNX21TZF"
-   ],
-   "units": 0,
-   "sales": 0.0,
-   "currency": "EUR",
-   "discount": "14%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "AV2ZG71DPRHQK",
    "kind": "coupon",
    "name": "Save 14% on Magnetic Child Lock",
@@ -4033,6 +4016,23 @@
    "asins": [
     "B0FNX21TZF",
     "B0GQVR12BX"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR",
+   "discount": "14%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A10FTXQWQSU06C",
+   "kind": "coupon",
+   "name": "Save 14% on Magnetic Child Lock",
+   "m": "NL",
+   "start": "2026-11-11",
+   "end": "2026-11-11",
+   "asins": [
+    "B0DNT4FNZ9",
+    "B0FNX21TZF"
    ],
    "units": 0,
    "sales": 0.0,
@@ -4807,22 +4807,6 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
-   "id": "A2FULLREMFB9LC",
-   "kind": "coupon",
-   "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
-   "m": "PL",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "asins": [
-    "B0DNTPCLRN"
-   ],
-   "units": 0,
-   "sales": 0.0,
-   "currency": "PLN",
-   "discount": "15%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
    "id": "A1HYOD9E7BSOCP",
    "kind": "coupon",
    "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
@@ -4834,6 +4818,22 @@
    ],
    "units": 1,
    "sales": 20.72,
+   "currency": "PLN",
+   "discount": "15%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "A2FULLREMFB9LC",
+   "kind": "coupon",
+   "name": "Zaoszczę 15 dź% na Podkładki Ochronne na Ścianę do Bramki Schodowej i Drzwiowej",
+   "m": "PL",
+   "start": "2026-11-24",
+   "end": "2026-11-24",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
    "currency": "PLN",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -5850,8 +5850,8 @@
     "B0F63Q4BLX",
     "B0F79C4Y9C"
    ],
-   "units": 191,
-   "sales": 3435.37,
+   "units": 190,
+   "sales": 3417.46,
    "currency": "EUR"
   },
   {
@@ -6269,6 +6269,24 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
+   "id": "A3ELLUS7RP6UTZ",
+   "kind": "coupon",
+   "name": "Save 10% on Baby Corner Protectors",
+   "m": "IE",
+   "start": "2026-12-10",
+   "end": "2026-12-15",
+   "asins": [
+    "B07PPXKJPQ",
+    "B0F63Q4BLX",
+    "B0F79C4Y9C"
+   ],
+   "units": 1,
+   "sales": 17.55,
+   "currency": "USD",
+   "discount": "10%",
+   "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
    "id": "A35044Z00EHJ2B",
    "kind": "coupon",
    "name": "Save 10% on Baby Corner Protectors",
@@ -6284,24 +6302,6 @@
    ],
    "units": 6,
    "sales": 47.52,
-   "currency": "USD",
-   "discount": "10%",
-   "discountKind": "PERCENT_OFF_LIST_PRICE"
-  },
-  {
-   "id": "A3ELLUS7RP6UTZ",
-   "kind": "coupon",
-   "name": "Save 10% on Baby Corner Protectors",
-   "m": "IE",
-   "start": "2026-12-10",
-   "end": "2026-12-15",
-   "asins": [
-    "B07PPXKJPQ",
-    "B0F63Q4BLX",
-    "B0F79C4Y9C"
-   ],
-   "units": 1,
-   "sales": 17.55,
    "currency": "USD",
    "discount": "10%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
@@ -6474,8 +6474,8 @@
     "B0GT1BWV7W",
     "B0GT1C3GYC"
    ],
-   "units": 11,
-   "sales": 227.63,
+   "units": 14,
+   "sales": 284.65,
    "currency": "EUR"
   },
   {
@@ -6490,8 +6490,8 @@
     "B072PPT9V3",
     "B0DMTJXH9W"
    ],
-   "units": 376,
-   "sales": 6378.18,
+   "units": 737,
+   "sales": 12506.6,
    "currency": "EUR"
   },
   {
@@ -6509,8 +6509,8 @@
     "B0D7QMS49B",
     "B0D7QMZZDG"
    ],
-   "units": 25,
-   "sales": 195.1,
+   "units": 52,
+   "sales": 403.74,
    "currency": "EUR"
   },
   {
@@ -6526,8 +6526,8 @@
     "B0GGJ5PCGC",
     "B0GGJ6VRCQ"
    ],
-   "units": 29,
-   "sales": 549.78,
+   "units": 53,
+   "sales": 1008.42,
    "currency": "EUR"
   },
   {
@@ -6545,8 +6545,8 @@
     "B0GT1BWV7W",
     "B0GT1C3GYC"
    ],
-   "units": 61,
-   "sales": 1160.47,
+   "units": 115,
+   "sales": 2249.03,
    "currency": "EUR"
   },
   {
@@ -6585,6 +6585,37 @@
    "discountKind": "PERCENT_OFF_LIST_PRICE"
   },
   {
+   "id": "a1eef493",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Almohadillas de Protección para Pared – Protectores Antideslizantes para Barandilla y Barreras de Escalera – Seguridad Infantil y para Mascotas",
+   "m": "ES",
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "asins": [
+    "B08NCRRM6M"
+   ],
+   "units": 12,
+   "sales": 108.52,
+   "currency": "EUR"
+  },
+  {
+   "id": "ee682b3b",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Blocca Cassetti per Bambini Chiavi Magnetico",
+   "m": "IT",
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "asins": [
+    "B072PPT9V3",
+    "B0DMTJXH9W"
+   ],
+   "units": 90,
+   "sales": 1572.28,
+   "currency": "EUR"
+  },
+  {
    "id": "92803ae2",
    "kind": "best_deal",
    "type": "BEST_DEAL",
@@ -6598,9 +6629,40 @@
     "B0DMTJXH9W",
     "B0DMTMHVK4"
    ],
-   "units": 90,
-   "sales": 1464.5,
+   "units": 199,
+   "sales": 3197.41,
    "currency": "GBP"
+  },
+  {
+   "id": "cfb56276",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Set di prese elettriche con meccanismo rotante - Protezione per neonati e bambini - Copripresa di sicurezza per evitare incidenti e scosse elettriche - Presa elettrica",
+   "m": "IT",
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "asins": [
+    "B0854MW97N",
+    "B0DJ1DGY6J"
+   ],
+   "units": 2,
+   "sales": 17.98,
+   "currency": "EUR"
+  },
+  {
+   "id": "9197b22b",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "WunderHippo 4x Protezioni per Cancelletto Scale & Porta – Protezione Muro Senza Forare – Supporti Antiscivolo per Barriere di Sicurezza Bambini e Cani",
+   "m": "IT",
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 6,
+   "sales": 48.66,
+   "currency": "EUR"
   },
   {
    "id": "A1L69OD9TAA6B5",
@@ -6619,6 +6681,213 @@
    "currency": "GBP",
    "discount": "15%",
    "discountKind": "PERCENT_OFF_LIST_PRICE"
+  },
+  {
+   "id": "d6418b79",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach 20x Hoekenbescherming voor Baby – Zelfklevende Hoekrandbeschermers van Rubber met Dubbelzijdige Tape – Tafelrandbescherming voor Hoeken, Tafel en Meubels",
+   "m": "NL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B0933B1NKB",
+    "B0933DBFMS",
+    "B0933F6ZWD",
+    "B0D7QMS49B",
+    "B0D7QMZZDG"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR"
+  },
+  {
+   "id": "2c9a5f66",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Baby kantskydd av skumplast, 6.2 m bordskantskydd, 8x hörnskydd, stötskydd för baby och barn",
+   "m": "SE",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B07PPXKJPQ",
+    "B0F63Q4BLX",
+    "B0F79C4Y9C"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "SEK"
+  },
+  {
+   "id": "da2b3af6",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Magnetyczna Blokada dla Dzieci – Niewidoczny Zamek Magnetyczny do Szafek i Szuflad – Zabezpieczenie bez Wiercenia",
+   "m": "PL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B072PPT9V3",
+    "B07JZCWJMW",
+    "B0DMTJXH9W"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "PLN"
+  },
+  {
+   "id": "82abf301",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Ochrona gniazdek elektrycznych z mechanizmem obrotowym – Zabezpieczenie dla dzieci do gniazdek ściennych i osłon gniazdek – Ochrona bezpieczeństwa dla niemowląt i dzieci",
+   "m": "PL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B0854MW97N",
+    "B0DJ1DGY6J"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "PLN"
+  },
+  {
+   "id": "149dabf3",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Protection pour Bébé – Coussin de Sécurité en Mousse Adhésive pour Angles de Table, Meubles, Bureau et Étagères – Protège-Tête pour Enfant",
+   "m": "BE",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B0933DBFMS",
+    "B0933F6ZWD",
+    "B0D7QMZZDG"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR"
+  },
+  {
+   "id": "def7368f",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach Randbescherming Baby van Schuimrubber – 6,2m Tafelrandbescherming & 12x Hoekbeschermers – Zelfklevende Dubbelzijdige Foam Tape voor Meubels & Babybed",
+   "m": "NL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B07PPXKJPQ",
+    "B0F63Q4BLX",
+    "B0F79C4Y9C"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR"
+  },
+  {
+   "id": "109537d5",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach zabezpieczenie krawędzi stołu z pianki, ochrona krawędzi stołu, 6,2 m, 12x ochraniacze narożników",
+   "m": "PL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B07PPXKJPQ",
+    "B0F63Q4BLX",
+    "B0F79C4Y9C"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "PLN"
+  },
+  {
+   "id": "03b1163e",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "WunderHippo 4x Wandbeschermingspads voor Traphek & Deurhek – Deurstopper zonder Boren – Antislip Beveiliging voor Kinderen",
+   "m": "NL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B0DNTPCLRN"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR"
+  },
+  {
+   "id": "2c63e15d",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "WunderHippo Magnetische kinderbeveiliging",
+   "m": "NL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B0DNT4FNZ9",
+    "B0FNX21TZF",
+    "B0GQVR12BX",
+    "B0GT1BWV7W",
+    "B0GT1C3GYC"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR"
+  },
+  {
+   "id": "57fe1d43",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "WunderHippo Magnetyczna Blokada dla Dzieci",
+   "m": "PL",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B0DNT4FNZ9",
+    "B0GQVR12BX",
+    "B0GT1BWV7W",
+    "B0GT1C3GYC"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "PLN"
+  },
+  {
+   "id": "28196f10",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "WunderHippo – Magnetisk Barnlås",
+   "m": "SE",
+   "start": "2026-12-17",
+   "end": "2026-12-21",
+   "asins": [
+    "B0DNT4FNZ9",
+    "B0GQVR12BX",
+    "B0GT1C3GYC",
+    "B0GT1Q95WK"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "SEK"
+  },
+  {
+   "id": "250de936",
+   "kind": "best_deal",
+   "type": "BEST_DEAL",
+   "name": "Hoffenbach – Magnetic Cupboard Locks",
+   "m": "IE",
+   "start": "2026-12-18",
+   "end": "2026-12-21",
+   "asins": [
+    "B072PPT9V3",
+    "B07JZCWJMW",
+    "B0DMTJXH9W"
+   ],
+   "units": 0,
+   "sales": 0.0,
+   "currency": "EUR"
   }
  ]
 }
