@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T15:37:00Z",
+ "generatedAt": "2026-12-22T21:20:26Z",
  "marketplace": "A1PA6795UKMFR9",
  "checks": [
   {
    "id": "actions",
    "item": "п.1",
-   "checkedAt": "2026-12-22T15:36:30Z",
+   "checkedAt": "2026-12-22T21:19:55Z",
    "status": "unavailable",
    "count": 0,
    "items": [],
@@ -17,16 +17,24 @@
   {
    "id": "stranded",
    "item": "п.2",
-   "checkedAt": "2026-12-22T15:36:56Z",
-   "status": "ok",
-   "count": 0,
-   "items": [],
-   "message": "Зависших запасов нет."
+   "checkedAt": "2026-12-22T21:20:22Z",
+   "status": "warn",
+   "count": 1,
+   "items": [
+    {
+     "asin": "B083XPJQV6",
+     "sku": "1T-HLG6-7RA4",
+     "title": "",
+     "quantity": "",
+     "reason": "Deleted listing"
+    }
+   ],
+   "message": "На складе 1 позиций без активного объявления — они не продаются, но занимают место и копят плату за хранение."
   },
   {
    "id": "listingStatus",
    "item": "п.3",
-   "checkedAt": "2026-12-22T15:36:57Z",
+   "checkedAt": "2026-12-22T21:20:23Z",
    "status": "ok",
    "count": 0,
    "items": [],
@@ -40,7 +48,7 @@
   {
    "id": "accountHealth",
    "item": "п.4",
-   "checkedAt": "2026-12-22T15:36:58Z",
+   "checkedAt": "2026-12-22T21:20:24Z",
    "status": "ok",
    "count": 0,
    "items": [
@@ -204,7 +212,7 @@
   {
    "id": "feedback",
    "item": "п.5",
-   "checkedAt": "2026-12-22T15:36:59Z",
+   "checkedAt": "2026-12-22T21:20:25Z",
    "status": "ok",
    "count": 1,
    "items": [
@@ -224,7 +232,7 @@
   {
    "id": "performanceNotifications",
    "item": "п.6",
-   "checkedAt": "2026-12-22T15:36:59Z",
+   "checkedAt": "2026-12-22T21:20:25Z",
    "status": "unavailable",
    "count": 0,
    "items": [],
@@ -236,7 +244,7 @@
   {
    "id": "pricingHealth",
    "item": "п.7",
-   "checkedAt": "2026-12-22T15:36:59Z",
+   "checkedAt": "2026-12-22T21:20:25Z",
    "status": "unavailable",
    "count": 0,
    "items": [],
@@ -248,7 +256,7 @@
   {
    "id": "messages",
    "item": "п.8",
-   "checkedAt": "2026-12-22T15:36:59Z",
+   "checkedAt": "2026-12-22T21:20:25Z",
    "status": "unavailable",
    "count": 0,
    "items": [],
@@ -260,7 +268,7 @@
   {
    "id": "customerReviews",
    "item": "п.9",
-   "checkedAt": "2026-12-22T15:36:59Z",
+   "checkedAt": "2026-12-22T21:20:25Z",
    "status": "unavailable",
    "count": 0,
    "items": [],
@@ -272,7 +280,7 @@
   {
    "id": "fbaPerformance",
    "item": "п.10",
-   "checkedAt": "2026-12-22T15:37:00Z",
+   "checkedAt": "2026-12-22T21:20:26Z",
    "status": "ok",
    "count": 0,
    "items": [],
@@ -281,7 +289,7 @@
   {
    "id": "cases",
    "item": "п.11",
-   "checkedAt": "2026-12-22T15:37:00Z",
+   "checkedAt": "2026-12-22T21:20:26Z",
    "status": "unavailable",
    "count": 0,
    "items": [],
